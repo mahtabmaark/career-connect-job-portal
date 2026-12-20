@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven build files
+target/
+*.class
+
+# Node.js
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+
+# Private uploaded resumes and local work files
+backend/private-uploads/
+backend/work/
